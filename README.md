@@ -48,6 +48,7 @@ To deliver an interactive visual tool that:
 
 7. Screenshots / Demos 
  https://github.com/abhi11hapse-ship-it/Food-Beverage-Industry-Marketing-Project/blob/main/Food%20%26%20Beverages%20Industry%20Project.png
- 
+ <img width="1148" height="667" alt="image" src="https://github.com/user-attachments/assets/c66c1485-c2f9-42d1-979b-62a35f721adb" />
+
 
 
