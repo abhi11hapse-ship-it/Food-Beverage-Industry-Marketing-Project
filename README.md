@@ -47,4 +47,4 @@ Supports decisions on target audience, pricing, packaging, marketing channels an
 Uncovers brand awareness, perception and penetration trends for CodeX against competitors.
 
 Screenshots / Demos 
-
+https://github.com/abhi11hapse-ship-it/Food-Beverage-Industry-Marketing-Project/blob/main/Food%20%26%20Beverages%20Industry%20Project.png  
