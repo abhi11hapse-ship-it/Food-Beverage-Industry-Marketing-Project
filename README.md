@@ -1,8 +1,8 @@
 # Food-Beverage-Industry-Marketing-Project
 
-1. Project Title / Headline
+1.  Project Title / Headline
 ⚡ CodeX Pulse: Energy Drink Consumer Insights Dashboard
-A dynamic, interactive Power BI dashboard built to explore energy drink survey data across 10 Indian cities, focusing on consumer demographics, brand competition, marketing channel effectiveness, brand penetration, and purchase behaviour for the emerging brand CodeX.
+    A dynamic, interactive Power BI dashboard built to explore energy drink survey data across 10 Indian cities, focusing on consumer demographics, brand   competition, marketing channel effectiveness, brand penetration, and purchase behaviour for the emerging brand CodeX.
 
 2. Short Description / Purpose
 
@@ -20,7 +20,7 @@ The dashboard was built using the following tools and technologies:
 
 4. Data Source
 
-Source: Codebasics Resume Project Challenge (Provide Insights to the Marketing Team in the Food & Beverage Industry).
+• Source: Codebasics Resume Project Challenge (Provide Insights to the Marketing Team in the Food & Beverage Industry).
 
 The dataset is a primary market research survey of energy drink consumers. It contains three CSV files:
 
@@ -29,7 +29,7 @@ The dataset is a primary market research survey of energy drink consumers. It co
 • fact_survey_responses – 10,000 survey responses covering consumption frequency, brand awareness and perception, current brand, taste rating, preferred  ingredients, packaging, price range, marketing channel, purchase location and consumption situations.
 
 5. Features / Highlights
-Business Problem
+• Business Problem
 
 The energy drink market is crowded, and a new brand like CodeX struggles to compete with established leaders. The marketing team lacks a quick way to answer key questions such as:
 
